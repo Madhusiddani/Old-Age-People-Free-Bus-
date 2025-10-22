@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Senior Free Bus Eligibility Check</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Senior Free Bus Program</h1>
+      <p class="subtitle">Check your eligibility instantly</p>
+    </header>
+
+    <div class="card">
+      <h2>Eligibility Requirements</h2>
+      <form class="enquiry-form">
+        <label class="checkbox-container">
+          Is your age above 50?
+          <input type="checkbox" id="ageAbove50" />
+        </label>
+
+        <label class="checkbox-container">
+          Do you have a valid Aadhar card?
+          <input type="checkbox" id="hasAadhar" />
+        </label>
+
+        <label class="checkbox-container">
+          Is a seat available on the next bus?
+          <input type="checkbox" id="seatAvailable" />
+        </label>
+        
+        <button type="button" id="checkStatus">Check Eligibility</button>
+      </form>
+      
+      <div id="status-container">
+        <p id="status">Fill out the form and click 'Check Eligibility' to see your status.</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
